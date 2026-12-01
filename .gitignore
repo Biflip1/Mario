@@ -1,0 +1,8 @@
+# Executáveis e arquivos compilados
+*.exe
+*.o
+super_mario
+mario
+
+# Arquivos gerados durante os testes
+ranking.txt

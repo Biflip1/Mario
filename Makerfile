@@ -1,0 +1,10 @@
+CC = gcc
+CFLAGS = -std=c11 -Wall -Wextra
+OBJS = main.c mapa.c entidades.c
+TARGET = super_mario
+
+all:
+	$(CC) $(OBJS) -o $(TARGET) $(CFLAGS)
+
+clean:
+	rm -f $(TARGET) $(TARGET).exe
